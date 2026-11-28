@@ -6,6 +6,7 @@ const nameScreen = document.getElementById("nameScreen");
 const enrollmentScreen = document.getElementById("enrollmentScreen");
 const invitationScreen = document.getElementById("invitationScreen");
 
+// Name form
 nameForm.addEventListener("submit", function(event) {
   event.preventDefault();
 
@@ -17,6 +18,7 @@ nameForm.addEventListener("submit", function(event) {
   enrollmentScreen.classList.add("active");
 });
 
+// Enrollment form
 enrollmentForm.addEventListener("submit", function(event) {
   event.preventDefault();
 
@@ -24,6 +26,25 @@ enrollmentForm.addEventListener("submit", function(event) {
 
   if (!enrollment) return;
 
+  const submitButton = enrollmentForm.querySelector("button");
+  submitButton.disabled = true;
+
+  // Show invitation screen
   enrollmentScreen.classList.remove("active");
   invitationScreen.classList.add("active");
+
+  const poster = invitationScreen.querySelector(".poster-wrap");
+
+  if (poster) {
+    poster.classList.remove("card-reveal");
+
+    // Smooth zoom-out reveal
+    requestAnimationFrame(() => {
+      requestAnimationFrame(() => {
+        poster.classList.add("card-reveal");
+      });
+    });
+  }
+
+  submitButton.disabled = false;
 });
