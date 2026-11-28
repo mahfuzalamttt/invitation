@@ -1,0 +1,91 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Graduation Celebration | Shab-e-Asraar</title>
+
+  <!-- CSS File -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- WELCOME SCREEN -->
+  <section id="nameScreen" class="screen active">
+
+    <div class="form-container">
+
+      <p class="top-label">GRADUATION CELEBRATION</p>
+
+      <h1>Welcome</h1>
+
+      <p>Please enter your full name</p>
+
+      <form id="nameForm">
+
+        <input
+          type="text"
+          id="guestName"
+          placeholder="Enter Your Name"
+          required
+          autocomplete="name"
+        >
+
+        <button type="submit">SUBMIT</button>
+
+      </form>
+
+    </div>
+
+  </section>
+
+
+  <!-- ENROLLMENT SCREEN -->
+  <section id="enrollmentScreen" class="screen">
+
+    <div class="form-container">
+
+      <p class="top-label">GUEST REGISTRATION</p>
+
+      <h1>Enrollment</h1>
+
+      <p>Please enter your enrollment number</p>
+
+      <form id="enrollmentForm">
+
+        <input
+          type="text"
+          id="enrollmentNumber"
+          placeholder="Enter Enrollment Number"
+          required
+        >
+
+        <button type="submit">SUBMIT</button>
+
+      </form>
+
+    </div>
+
+  </section>
+
+
+  <!-- INVITATION SCREEN -->
+    <section id="invitationScreen" class="screen">
+    <div class="poster-wrap">
+        <img
+        src="invitation-card.jpeg"
+        class="invitation-poster"
+        alt="Shab-e-Asraar Invitation Card"
+        >
+    </div>
+    </section>
+
+
+  <!-- JavaScript File -->
+  <script src="script.js"></script>
+
+</body>
+</html>

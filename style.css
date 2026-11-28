@@ -1,0 +1,203 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: 'Playfair Display', Georgia, serif;
+  color: #f5e6c8;
+  background:
+    radial-gradient(ellipse at top, #641c22 0%, #350c12 48%, #160609 100%);
+}
+
+/* Screen control */
+.screen {
+  display: none;
+  min-height: 100vh;
+  width: 100%;
+  padding: 25px 18px;
+}
+
+.screen.active {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Form card */
+.form-container {
+  width: min(100%, 460px);
+  padding: 45px 30px;
+  text-align: center;
+  background: rgba(35, 7, 11, 0.82);
+  border: 1px solid #bd965b;
+  outline: 1px solid rgba(189,150,91,0.25);
+  outline-offset: 8px;
+  box-shadow: 0 15px 60px rgba(0,0,0,0.5);
+}
+
+.top-label {
+  font-family: 'Cinzel', serif;
+  font-size: 12px;
+  letter-spacing: 4px;
+  color: #d6b477;
+}
+
+.form-container h1 {
+  font-family: 'Cinzel', serif;
+  font-size: clamp(32px, 8vw, 48px);
+  font-weight: 500;
+  color: #f4dba9;
+  margin: 28px 0 16px;
+}
+
+.form-container > p:not(.top-label) {
+  font-size: 17px;
+  color: #e5cda5;
+  margin-bottom: 28px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+input {
+  width: 100%;
+  padding: 15px;
+  background: #260b10;
+  border: 1px solid #a77b43;
+  border-radius: 2px;
+  color: #fff1d4;
+  font-family: Georgia, serif;
+  font-size: 16px;
+  outline: none;
+}
+
+input::placeholder {
+  color: #bda68a;
+}
+
+input:focus {
+  border-color: #f0cf91;
+  box-shadow: 0 0 12px rgba(218,176,105,0.2);
+}
+
+button {
+  padding: 14px;
+  background: linear-gradient(135deg, #b58a4e, #78502b);
+  border: 1px solid #e4c58c;
+  color: #21090c;
+  font-family: 'Cinzel', serif;
+  font-weight: 700;
+  font-size: 14px;
+  letter-spacing: 2px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+button:hover {
+  background: linear-gradient(135deg, #e1c18a, #ad7940);
+  transform: translateY(-2px);
+}
+
+/* Invitation card */
+#invitationScreen {
+  background:
+    radial-gradient(circle at center, #5c171e, #180609 85%);
+  padding: 35px 14px;
+}
+
+.poster-wrap {
+  position: relative;
+  width: min(100%, 480px);
+  margin: auto;
+  border: 2px solid #bd965b;
+  box-shadow: 0 0 35px rgba(0,0,0,0.7);
+  overflow: hidden;
+}
+
+.invitation-poster {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.guest-plaque {
+  position: absolute;
+  top: 47%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 78%;
+  padding: 12px 8px;
+  text-align: center;
+  color: #f7dfad;
+  background: rgba(43, 8, 12, 0.91);
+  border: 1px solid #c49a55;
+  box-shadow: 0 0 18px rgba(0,0,0,0.5);
+}
+
+.guest-plaque span {
+  font-family: 'Cinzel', serif;
+  font-size: 10px;
+  letter-spacing: 3px;
+  color: #d6b77c;
+}
+
+.guest-plaque h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(19px, 5vw, 27px);
+  margin: 8px 0;
+  overflow-wrap: anywhere;
+}
+
+.guest-plaque p {
+  font-family: 'Cinzel', serif;
+  font-size: 10px;
+  letter-spacing: 1px;
+  margin: 0;
+}
+
+.guest-plaque strong {
+  color: #fff0c8;
+}
+
+@media (max-width: 400px) {
+  .form-container {
+    padding: 35px 20px;
+  }
+
+  .guest-plaque {
+    padding: 6px;
+  }
+
+  .guest-plaque span {
+    font-size: 8px;
+  }
+
+  .guest-plaque p {
+    font-size: 8px;
+  }
+}
+.guest-plaque,
+.guest-details {
+  display: none !important;
+}
+
+.poster-wrap {
+  width: min(100%, 480px);
+  margin: auto;
+  border: none;
+  box-shadow: none;
+}
+
+.invitation-poster {
+  display: block;
+  width: 100%;
+  height: auto;
+}
